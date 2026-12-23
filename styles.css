@@ -1,3 +1,22 @@
+
+.button1{
+background:linear-gradient(to top left,#505050,#000000);
+border: 80px;
+border-radius: 450px;
+color: black;
+cursor: pointer;
+display: inline-block;
+font-family:serif;
+font-size:40px;
+font-weight: bold;
+height: 225px;
+margin: -5px;
+padding: 80px;
+text-align: center;
+text-decoration:none;
+width: 450px;
+vertical-align: middle;
+}
 .button1:hover {
 background:linear-gradient(to top left,#505050,#000000);
 border: 80px;
