@@ -38,14 +38,14 @@ animation: blink 240s infinite;
 100% { background-color:rgb(50,40,150); }
 
 
-.html{
+html{
   height: 100%;
   margin: 0;
   padding: 0;
   width: 100%;
 }
 
-.body {
+body {
   display: flex;
   flex-direction: column;
   justify-content: center; /* Centers everything vertically */
