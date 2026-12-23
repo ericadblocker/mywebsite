@@ -63,25 +63,24 @@ body {
 }
 
 
-.button1{
-display:center;
-background:linear-gradient(to top left,#90ff90,#9090ff);
-border: 80px;
-border-radius: 450px;
-color: black;
-cursor: pointer;
-display: inline-block;
-font-family:serif;
-font-size:40px;
-font-weight: bold;
-height: 225px;
-margin: -5px;
-padding: 80px;
-text-align: center;
-text-decoration:none;
-width: 450px;
-vertical-align: middle;
+.button1 {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to top left, #90ff90, #9090ff);
+  border: none;
+  border-radius: 450px;
+  color: black;
+  cursor: pointer;
+  font-family: serif;
+  font-size: 40px;
+  font-weight: bold;
+  height: 225px;
+  width: 450px;
+  text-align: center;
+  text-decoration: none;
 }
+
 
 
 .button1:clicked {
