@@ -60,13 +60,11 @@ animation: blink 850s infinite;
 }
 </style>
 <style> 
-html, body { 
+html { 
 height: 100%; 
 margin: 0; 
 padding: 0; 
 width: 100%;
-} 
-body { 
 display: table; 
 } 
 .my-block { 
@@ -78,22 +76,12 @@ color:#000000;
 }
 </style> 
 <style> 
-html, body { 
+body { 
 height: 100%; 
 margin: 0; 
 padding: 0; 
 width: 100%; 
-} 
-body { 
 display: table; 
-} 
-.my-block { 
-text-align: center; 
-display: table-cell; 
-vertical-align: middle; 
-font-family:serif;
-font-size:50px;
-color:#000000;
 } 
 </style>
 <head> 
