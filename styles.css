@@ -1,5 +1,5 @@
 
-blink{ 
+.blink{ 
 animation: blink 850s infinite; 
 } 
 @keyframes blink{
