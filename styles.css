@@ -58,6 +58,7 @@ color:#000000;
 
 
 html, body { 
+display:center;
 height: 100%; 
 margin: 0; 
 padding: 0; 
@@ -67,6 +68,7 @@ body {
 display: table; 
 } 
 .my-block { 
+display:center;
 text-align: center; 
 display: table-cell; 
 vertical-align: middle; 
@@ -77,6 +79,7 @@ color:#000000;
 
 
 .button1{
+display:center;
 background:linear-gradient(to top left,#90ff90,#9090ff);
 border: 80px;
 border-radius: 450px;
@@ -97,6 +100,7 @@ vertical-align: middle;
 
 
 .button1:clicked {
+display:center;
 background:linear-gradient(to top left,#000000,#808080);
 border: 80px;
 border-radius: 450px;
