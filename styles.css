@@ -1,0 +1,44 @@
+.button1 {
+  background: linear-gradient(to top left, #90ff90, #9090ff);
+  border: none;
+  border-radius: 450px;
+  color: black;
+  padding: 80px;
+  height: 225px;
+  width: 450px;
+  text-decoration: none;
+  font-family: serif;
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 40px;
+  font-weight: bold;
+  margin: -5px;
+  cursor: pointer;
+}
+
+
+html { 
+height: 100%; 
+margin: 0; 
+padding: 0; 
+width: 100%;
+display: table; 
+} 
+
+body { 
+height: 100%; 
+margin: 0; 
+padding: 0; 
+width: 100%;
+display: table; 
+} 
+
+
+.my-block { 
+text-align:center; 
+display:table-cell;  
+font-family:serif;
+font-size:50px;
+color:#000000;
+}
