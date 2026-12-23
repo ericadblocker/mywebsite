@@ -38,14 +38,14 @@ animation: blink 240s infinite;
 100% { background-color:rgb(50,40,150); }
 
 
-.html, body {
+html, body {
   height: 100%;
   margin: 0;
   padding: 0;
   width: 100%;
 }
 
-.body {
+body {
   display: flex;
   flex-direction: column;
   justify-content: center; /* Centers everything vertically */
@@ -53,7 +53,7 @@ animation: blink 240s infinite;
   text-align: center;
 }
 
-.my-block {
+my-block {
   font-family: sans-serif;
   font-size: 50px;
   color: #000000;
@@ -63,7 +63,7 @@ animation: blink 240s infinite;
 }
 
 
-.button1{
+button1{
 display:center;
 background:linear-gradient(to top left,#90ff90,#9090ff);
 border: 80px;
@@ -84,7 +84,7 @@ vertical-align: middle;
 }
 
 
-.button1:clicked {
+button1:clicked {
 display:center;
 background:linear-gradient(to top left,#000000,#808080);
 border: 80px;
