@@ -40,26 +40,6 @@ animation: blink 240s infinite;
 75% { background-color:rgb(100,50,150); }
 100% { background-color:rgb(50,40,150); }
 </style>
-<style>
-.button1 {
-background:linear-gradient(to top left,#90ff90,#9090ff);
-  border: 80px;
-  color: black;
-  padding: 80px;
-  height: 225px;
-  width: 450px;
-  text-decoration:none;
-  font-family:serif;
-  display: inline-block;
-  text-align: center;
-  vertical-align: middle;
-  font-size:40px;
-  font-weight: bold;
-  margin: -5px;
-  cursor: pointer;
-}
-.button1 {border-radius: 450px;}
-</style>
 <style> 
 html, body { 
 height: 100%; 
