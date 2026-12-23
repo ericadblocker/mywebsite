@@ -38,7 +38,7 @@ animation: blink 240s infinite;
 100% { background-color:rgb(50,40,150); }
 
 
-html, body {
+html{
   height: 100%;
   margin: 0;
   padding: 0;
