@@ -1,7 +1,5 @@
-<!DOCTYPE html>
-<html lang="en" class="blink"> 
-<link rel="stylesheet" href="styles.css"></link>
-<head> 
+!DOCTYPE html>
+<html lang="en" class="blink">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WYZRTS985J"></script>
 <script>
@@ -13,6 +11,122 @@
 </script>
 <title>My Official Website</title>
 </head>
+<style>
+.blink{ 
+animation: blink 240s infinite; 
+} 
+@keyframes blink{
+100% { background-color:rgb(50,40,150); }
+75% { background-color:rgb(100,50,150); }
+62.5% { background-color:rgb(150,200,255); }
+50% { background-color:rgb(230,200,255); }
+37.5% { background-color:rgb(230,200,255); }
+25% { background-color:rgb(150,200,255); }
+12.5% { background-color:rgb(100,50,150); }
+0% { background-color:rgb(50,40,150); }
+0% { background-color:rgb(50,40,150); }
+12.5% { background-color:rgb(100,50,150); }
+25% { background-color:rgb(150,200,255); }
+37.5% { background-color:rgb(230,200,255); }
+50% { background-color:rgb(230,200,255); }
+62.5% { background-color:rgb(150,200,255); }
+75% { background-color:rgb(100,50,150); }
+100% { background-color:rgb(50,40,150); }}
+@-webkit-keyframes blink{ 
+100% { background-color:rgb(50,40,150); }
+75% { background-color:rgb(100,50,150); }
+62.5% { background-color:rgb(150,200,255); }
+50% { background-color:rgb(230,200,255); }
+37.5% { background-color:rgb(230,200,255); }
+25% { background-color:rgb(150,200,255); }
+12.5% { background-color:rgb(100,50,150); }
+0% { background-color:rgb(50,40,150); }
+0% { background-color:rgb(50,40,150); }
+12.5% { background-color:rgb(100,50,150); }
+25% { background-color:rgb(150,200,255); }
+37.5% { background-color:rgb(230,200,255); }
+50% { background-color:rgb(230,200,255); }
+62.5% { background-color:rgb(150,200,255); }
+75% { background-color:rgb(100,50,150); }
+100% { background-color:rgb(50,40,150); }
+</style>
+<style> 
+html, body { 
+height: 100%; 
+margin: 0; 
+padding: 0; 
+width: 100%;
+} 
+body { 
+display: table; 
+} 
+.my-block { 
+text-align:center; 
+display:table-cell;  
+font-family:sans-serif;
+font-size:50px;
+color:#000000;
+}
+</style> 
+<style> 
+html, body { 
+height: 100%; 
+margin: 0; 
+padding: 0; 
+width: 100%; 
+} 
+body { 
+display: table; 
+} 
+.my-block { 
+text-align: center; 
+display: table-cell; 
+vertical-align: middle; 
+font-family:serif;
+font-size:50px;
+color:#000000;
+} 
+</style>
+<style>
+.button1{
+background:linear-gradient(to top left,#90ff90,#9090ff);
+border: 80px;
+border-radius: 450px;
+color: black;
+cursor: pointer;
+display: inline-block;
+font-family:serif;
+font-size:40px;
+font-weight: bold;
+height: 225px;
+margin: -5px;
+padding: 80px;
+text-align: center;
+text-decoration:none;
+width: 450px;
+vertical-align: middle;
+}
+</style>
+<style>
+.button1:clicked {
+background:linear-gradient(to top left,#000000,#808080);
+border: 80px;
+border-radius: 450px;
+color: black;
+cursor: pointer;
+display: inline-block;
+font-family:serif;
+font-size:40px;
+font-weight: bold;
+height: 225px;
+margin: -5px;
+padding: 80px;
+text-align: center;
+text-decoration:none;
+width: 450px;
+vertical-align: middle;
+}
+</style>
 <body>
 <style>
 img {
