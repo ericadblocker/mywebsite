@@ -72,6 +72,9 @@ width: 100%;
 display: table; 
 } 
 
+.img {
+  border: 15px solid rgb(200,60,60);
+}
 
 .my-block { 
 text-align:center; 
