@@ -1,4 +1,4 @@
-.button1:clicked {
+.button1:click {
 background:linear-gradient(to top left,#505050,#000000);
   border: 80px;
   color: black;
