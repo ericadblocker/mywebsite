@@ -39,6 +39,7 @@ animation: blink 240s infinite;
 
 
 html, body { 
+display:center;
 height: 100%; 
 margin: 0; 
 padding: 0; 
