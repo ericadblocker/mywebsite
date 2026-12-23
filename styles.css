@@ -1,1 +1,17 @@
-.button:clicked
+.button1:clicked {
+background:linear-gradient(to top left,#505050,#000000);
+  border: 80px;
+  color: black;
+  padding: 80px;
+  height: 225px;
+  width: 450px;
+  text-decoration:none;
+  font-family:serif;
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  font-size:40px;
+  font-weight: bold;
+  margin: -5px;
+  cursor: pointer;
+}
