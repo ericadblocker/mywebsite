@@ -42,7 +42,7 @@ animation: blink 60s infinite;
   color: black;
   padding: 80px;
   height: 100px;
-  width: 275px;
+  width: 250px;
   text-decoration: none;
   font-family: serif;
   display: inline-block;
@@ -53,14 +53,14 @@ animation: blink 60s infinite;
   margin: -5px;
   cursor: pointer;
 }
-.button:click {
+.button:hover {
   background: linear-gradient(to top left, #ffffff, #808080);
   border: none;
   border-radius: 450px;
   color: white;
   padding: 80px;
   height: 100px;
-  width: 275px;
+  width: 250px;
   text-decoration: none;
   font-family: serif;
   display: inline-block;
