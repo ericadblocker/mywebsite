@@ -35,7 +35,7 @@ animation: blink 240s infinite;
 62.5% { background-color:rgb(150,200,255); }
 75% { background-color:rgb(100,50,150); }
 100% { background-color:rgb(50,40,150); }}
-.button {
+.button1 {
   background: linear-gradient(to top left, #90ff90, #9090ff);
   border: none;
   border-radius: 200px;
@@ -53,7 +53,7 @@ animation: blink 240s infinite;
   margin: -5px;
   cursor: pointer;
 }
-.button:click {
+.button1:click {
   background: linear-gradient(to top left, #ffffff, #404040, #909090);
   border: none;
   border-radius: 200px;
