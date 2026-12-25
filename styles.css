@@ -1,6 +1,6 @@
 
 .blink{ 
-animation: blink 120s infinite; 
+animation: blink 60s infinite; 
 } 
 @keyframes blink{
 100% { background-color:rgb(50,40,150); }
