@@ -53,7 +53,7 @@ animation: blink 60s infinite;
   margin: -5px;
   cursor: pointer;
 }
-.button:clicked {
+.button:click {
   background: linear-gradient(to top left, #ffffff, #808080);
   border: none;
   border-radius: 450px;
