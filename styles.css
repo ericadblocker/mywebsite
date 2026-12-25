@@ -71,8 +71,6 @@ animation: blink 60s infinite;
   margin: -5px;
   cursor: pointer;
 }
-
-
 html { 
 height: 100%; 
 margin: 0; 
@@ -83,7 +81,6 @@ flex-direction: column;
 justify-content: center;
 align-items: center;
 } 
-
 body { 
 height: 100%; 
 margin: 0; 
@@ -94,14 +91,12 @@ flex-direction: column;
 justify-content: center;
 align-items: center;
 } 
-
 img {
   border: 15px solid rgb(200,60,60);
   display: flex;
   flex-direction: column;
   align-items: center;
 }
-
 .my-block { 
 text-align:center; 
 font-family:serif;
