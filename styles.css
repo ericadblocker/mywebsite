@@ -38,11 +38,11 @@ animation: blink 240s infinite;
 .button1 {
   background: linear-gradient(to top left, #90ff90, #9090ff);
   border: none;
-  border-radius: 200px;
+  border-radius: 175px;
   color: black;
   padding: 80px;
-  height: 50px;
-  width: 300px;
+  height: 30px;
+  width: 250px;
   text-decoration: none;
   font-family: serif;
   display: inline-block;
@@ -53,14 +53,14 @@ animation: blink 240s infinite;
   margin: -5px;
   cursor: pointer;
 }
-.button1:clicked {
+.button1:hover {
   background: linear-gradient(to top left, #ffffff, #404040, #909090);
   border: none;
-  border-radius: 200px;
+  border-radius: 175px;
   color: white;
   padding: 80px;
-  height: 50px;
-  width: 300px;
+  height: 30px;
+  width: 250px;
   text-decoration: none;
   font-family: serif;
   display: inline-block;
