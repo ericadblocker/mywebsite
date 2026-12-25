@@ -42,8 +42,26 @@ animation: blink 60s infinite;
   border-radius: 450px;
   color: black;
   padding: 80px;
-  height: 225px;
-  width: 450px;
+  height: 125px;
+  width: 350px;
+  text-decoration: none;
+  font-family: serif;
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 40px;
+  font-weight: bold;
+  margin: -5px;
+  cursor: pointer;
+}
+.button1:clicked {
+  background: linear-gradient(to top left, #ffffff, #808080);
+  border: none;
+  border-radius: 450px;
+  color: white;
+  padding: 80px;
+  height: 125px;
+  width: 350px;
   text-decoration: none;
   font-family: serif;
   display: inline-block;
