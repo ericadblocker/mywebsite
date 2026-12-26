@@ -113,11 +113,11 @@ align-items: center;
   /* Translucent gradient to look like clear water */
   background: linear-gradient(
     to bottom,
-    rgba(255, 255, 255, 0.1),
-    rgba(255, 255, 255, 0.5)
+    rgba(255, 255, 255, 0.01),
+    rgba(255, 255, 255, 0.05)
   );
   border-radius: 50% 50% 50% 50% / 15% 15% 85% 85%; /* Teardrop taper */
-  box-shadow: inset 0 -2px 4px rgba(255, 255, 255, 0.4);
+  box-shadow: inset 0 -2px 4px rgba(255, 255, 255, 0.04);
   animation: rainFall linear infinite;
 }
 
