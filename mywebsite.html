@@ -45,8 +45,7 @@ button class="background-color:#ffffff";
     drop.style.animationDelay = Math.random() * 2 + 's';
     
     const scale = Math.random() * 0.5 + 0.7;
-    drop.style.transform = `scale(${scale})`;
-
+    drop.style.setProperty('--scale', scale);
     rainContainer.appendChild(drop);
   }
 </script>
