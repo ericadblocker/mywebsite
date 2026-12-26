@@ -35,6 +35,16 @@ animation: blink 240s infinite;
 62.5% { background-color:rgb(150,200,255); }
 75% { background-color:rgb(100,50,150); }
 100% { background-color:rgb(50,40,150); }}
+.snow-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9999;
+}
 .button1 {
   background: linear-gradient(to top left, #90ff90, #9090ff);
   border: none;
