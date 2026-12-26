@@ -14,9 +14,8 @@
 <title>My Official Website</title>
 </head>
 <body>
-<!-- Snow Overlay Container -->
-<div class="snow-container" aria-hidden="true"></div>
-
+<!-- Rain Overlay Container (place right after <body>) -->
+<div class="rain-container" aria-hidden="true"></div>
 <br/><br/><h1 class="my-block">Hello, My Name Is Erica,<br/><br/>I Hope Your Day Is Filled<br/><br/>With Peace and Mindfulness!<br/><br/>
 <img src="https://i.ibb.co/5XYTX7FY/IMG-0100.jpg" height="550px" width="560px"/>
 <br/><br/>If You Want To Know More<br/><br/>About Me, Please Feel Free<br/><br/>To Click My Linktree Below:<br/><br/><br/>
@@ -31,25 +30,23 @@ button class="background-color:#ffffff";
 </script>
 <div class="blink"></div>
 <div style="background-class:"blink";></div>
-<!-- Snow Generator Script -->
 <script>
-  const snowContainer = document.querySelector('.snow-container');
-  const snowflakeCount = 50; // Adjust this number for more or less snow
+  const rainContainer = document.querySelector('.rain-container');
+  const dropCount = 80; // More drops for a steady rainfall
 
-  for (let i = 0; i < snowflakeCount; i++) {
-    const snowflake = document.createElement('div');
-    snowflake.classList.add('snowflake');
+  for (let i = 0; i < dropCount; i++) {
+    const drop = document.createElement('div');
+    drop.classList.add('raindrop');
     
-    // Randomize size, horizontal position, fall speed, and delay
-    const size = Math.random() * 6 + 4 + 'px';
-    snowflake.style.width = size;
-    snowflake.style.height = size;
-    snowflake.style.left = Math.random() * 100 + 'vw';
-    snowflake.style.animationDuration = Math.random() * 5 + 5 + 's'; // 5 to 10 seconds
-    snowflake.style.animationDelay = Math.random() * 5 + 's';
-    snowflake.style.opacity = Math.random() * 0.7 + 0.3;
+    // Randomize position, speed, delay, and slight size variation
+    drop.style.left = Math.random() * 100 + 'vw';
+    drop.style.animationDuration = Math.random() * 0.6 + 0.6 + 's'; // Fast: 0.6s to 1.2s
+    drop.style.animationDelay = Math.random() * 2 + 's';
+    
+    const scale = Math.random() * 0.5 + 0.7;
+    drop.style.transform = `scale(${scale})`;
 
-    snowContainer.appendChild(snowflake);
+    rainContainer.appendChild(drop);
   }
 </script>
 </body>
