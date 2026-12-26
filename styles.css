@@ -57,6 +57,7 @@ animation: blink 1800s infinite;
 }
 .button1:active {
   background: linear-gradient(to top left, #ffffff, #404040, #909090);
+  text-color:#ffffff;
 }
 html { 
 height: 100%; 
