@@ -93,32 +93,3 @@ display: flex;
 flex-direction: column;
 align-items: center;
 }
-/* Snowing Effect Styles */
-.snow-container {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none; /* Ensures clicks pass right through to your Linktree button */
-  z-index: 9999;
-  overflow: hidden;
-}
-
-.snowflake {
-  position: absolute;
-  top: -10px;
-  background-color: #ffffff;
-  border-radius: 50%;
-  box-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
-  animation: fall linear infinite;
-}
-
-@keyframes fall {
-  0% {
-    transform: translateY(-10vh) translateX(0);
-  }
-  100% {
-    transform: translateY(110vh) translateX(20px);
-  }
-}
