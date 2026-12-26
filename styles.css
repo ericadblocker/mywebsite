@@ -1,6 +1,6 @@
 /* Color Changing Background */
 .blink{ 
-animation: blink 240s infinite; 
+animation: blink 1800s infinite; 
 } 
 @keyframes blink{
 100% { background-color:rgb(50,40,150); }
