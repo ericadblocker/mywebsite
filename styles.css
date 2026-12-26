@@ -53,24 +53,6 @@ animation: blink 240s infinite;
   margin: -5px;
   cursor: pointer;
 }
-.button1:clicked {
-  background: linear-gradient(to top left, #ffffff, #404040, #909090);
-  border: none;
-  border-radius: 175px;
-  color: white;
-  padding: 30px;
-  height: 100px;
-  width: 250px;
-  text-decoration: none;
-  font-family: serif;
-  display: inline-block;
-  text-align: center;
-  vertical-align: middle;
-  font-size: 25px;
-  font-weight: bold;
-  margin: -5px;
-  cursor: pointer;
-}
 .button1:active {
   background: linear-gradient(to top left, #ffffff, #404040, #909090);
 }
