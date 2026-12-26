@@ -108,7 +108,7 @@ align-items: center;
 .raindrop {
   position: absolute;
   top: -50px;
-  width: 6px;
+  width: 10px;
   height: 36px;
   /* Translucent gradient to look like clear water */
   background: linear-gradient(
