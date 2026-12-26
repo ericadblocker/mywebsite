@@ -15,7 +15,6 @@
 <body>
 <!-- Snow Overlay Container -->
 <div class="snow-container" aria-hidden="true"></div>
-
 <br/><br/><h1 class="my-block">Hello, My Name Is Erica,<br/><br/>I Hope Your Day Is Filled<br/><br/>With Peace and Mindfulness!<br/><br/>
 <img src="https://i.ibb.co/5XYTX7FY/IMG-0100.jpg" height="550px" width="560px"/>
 <br/><br/>If You Want To Know More<br/><br/>About Me, Please Feel Free<br/><br/>To Click My Linktree Below:<br/><br/><br/>
@@ -34,11 +33,9 @@ button class="background-color:#ffffff";
 <script>
   const snowContainer = document.querySelector('.snow-container');
   const snowflakeCount = 50; // Adjust this number for more or less snow
-
   for (let i = 0; i < snowflakeCount; i++) {
     const snowflake = document.createElement('div');
     snowflake.classList.add('snowflake');
-    
     // Randomize size, horizontal position, fall speed, and delay
     const size = Math.random() * 6 + 4 + 'px';
     snowflake.style.width = size;
@@ -47,7 +44,6 @@ button class="background-color:#ffffff";
     snowflake.style.animationDuration = Math.random() * 5 + 5 + 's'; // 5 to 10 seconds
     snowflake.style.animationDelay = Math.random() * 5 + 's';
     snowflake.style.opacity = Math.random() * 0.7 + 0.3;
-
     snowContainer.appendChild(snowflake);
   }
 </script>
