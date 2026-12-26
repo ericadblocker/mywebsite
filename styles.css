@@ -107,17 +107,17 @@ align-items: center;
 
 .raindrop {
   position: absolute;
-  top: -50px;
-  width: 10px;
-  height: 36px;
+  top: -100px;
+  width: 30px;
+  height: 65px;
   /* Translucent gradient to look like clear water */
   background: linear-gradient(
     to bottom,
-    rgba(255, 255, 255, 0.1),
-    rgba(255, 255, 255, 0.75)
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.95)
   );
   border-radius: 50% 50% 50% 50% / 15% 15% 85% 85%; /* Teardrop taper */
-  box-shadow: inset 0 -2px 4px rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 -2px 4px rgba(255, 255, 255, 0.45);
   animation: rainFall linear infinite;
 }
 
