@@ -1,0 +1,24 @@
+<!-- Snow Overlay Container -->
+<div class="snow-container" aria-hidden="true"></div>
+
+<!-- Snow Generator Script -->
+<script>
+  const snowContainer = document.querySelector('.snow-container');
+  const snowflakeCount = 50; // Adjust this number for more or less snow
+
+  for (let i = 0; i < snowflakeCount; i++) {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    
+    // Randomize size, horizontal position, fall speed, and delay
+    const size = Math.random() * 6 + 4 + 'px';
+    snowflake.style.width = size;
+    snowflake.style.height = size;
+    snowflake.style.left = Math.random() * 100 + 'vw';
+    snowflake.style.animationDuration = Math.random() * 5 + 5 + 's'; // 5 to 10 seconds
+    snowflake.style.animationDelay = Math.random() * 5 + 's';
+    snowflake.style.opacity = Math.random() * 0.7 + 0.3;
+
+    snowContainer.appendChild(snowflake);
+  }
+</script>
